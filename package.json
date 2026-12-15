@@ -6,9 +6,6 @@
     "pebble-app"
   ],
   "private": true,
-  "dependencies": {
-    "pebble-clay": "^1.0.4"
-  },
   "pebble": {
     "displayName": "tide",
     "uuid": "b581c840-e4b6-4f4d-a261-b1b4af70a65a",
@@ -19,7 +16,9 @@
       "basalt",
       "chalk",
       "diorite",
-      "emery"
+      "emery",
+      "flint",
+      "gabbro"
     ],
     "watchapp": {
       "watchface": true
@@ -42,5 +41,8 @@
     "capabilities": [
       "configurable"
     ]
+  },
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
   }
 }
